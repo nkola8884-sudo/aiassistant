@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant - Гид по нейросетям</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/brain.png">
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <button class="theme-switch" id="themeSwitch">
+            <i class="fas fa-sun"></i> <span>Светлая тема</span>
+        </button>
+        <div class="container">
+            <h1><i class="fas fa-brain"></i> AI Assistant</h1>
+            <p>Ваш гид в мире нейросетей и искусственного интеллекта</p>
+            <div class="stats">
+                <div class="stat">
+                    <span class="number">15+</span>
+                    <span class="label">Моделей</span>
+                </div>
+                <div class="stat">
+                    <span class="number">200+</span>
+                    <span class="label">Промптов</span>
+                </div>
+                <div class="stat">
+                    <span class="number">100%</span>
+                    <span class="label">Бесплатно</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Навигация -->
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-container">
+                <a href="#basics" class="nav-link active"><i class="fas fa-info-circle"></i> Основы</a>
+                <a href="#models" class="nav-link"><i class="fas fa-star"></i> Модели</a>
+                <a href="#compare" class="nav-link"><i class="fas fa-balance-scale"></i> Сравнить</a>
+                <a href="#prompts" class="nav-link"><i class="fas fa-lightbulb"></i> Промпты</a>
+                <a href="#features" class="nav-link"><i class="fas fa-magic"></i> Возможности</a>
+                <a href="#learning" class="nav-link"><i class="fas fa-graduation-cap"></i> Обучение</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Раздел 1: Основы -->
+        <section id="basics" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-question-circle"></i> Что такое нейросети?</h2>
+                <p class="section-subtitle">Объясняем сложное простыми словами</p>
+            </div>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-project-diagram"></i></div>
+                    <h3>Как мозг</h3>
+                    <p>Нейросеть имитирует работу человеческого мозга. Она состоит из "нейронов", которые передают информацию друг другу.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-cogs"></i></div>
+                    <h3>Самообучение</h3>
+                    <p>ИИ учится на примерах. Чем больше данных он анализирует, тем лучше становится в решении задач.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-shapes"></i></div>
+                    <h3>Для всех задач</h3>
+                    <p>Текст, изображения, музыка, код, видео — современные нейросети умеют создавать любой контент.</p>
+                </div>
+            </div>
+
+            <!-- Плюсы и минусы -->
+            <div class="pros-cons">
+                <div class="pros">
+                    <h3><i class="fas fa-check-circle"></i> Преимущества</h3>
+                    <ul>
+                        <li>Работает в 100 раз быстрее человека</li>
+                        <li>Не устает и не делает ошибок от усталости</li>
+                        <li>Анализирует огромные объемы данных</li>
+                        <li>Учится на своих ошибках</li>
+                        <li>Доступен 24/7</li>
+                    </ul>
+                </div>
+                <div class="cons">
+                    <h3><i class="fas fa-times-circle"></i> Ограничения</h3>
+                    <ul>
+                        <li>Требует много вычислительной мощности</li>
+                        <li>Нужны качественные данные для обучения</li>
+                        <li>Иногда "галлюцинирует" (выдает ложную информацию)</li>
+                        <li>Не понимает контекст как человек</li>
+                        <li>Дорогой в разработке</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Раздел 2: Модели -->
+        <section id="models" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-trophy"></i> Популярные модели 2024</h2>
+                <p class="section-subtitle">Выбирайте инструмент под вашу задачу</p>
+            </div>
+            <div class="models-grid" id="modelsGrid"></div>
+        </section>
+
+        <!-- Раздел 3: Сравнение -->
+        <section id="compare" class="section comparison-section">
+            <div class="section-header">
+                <h2><i class="fas fa-balance-scale"></i> Сравнение нейросетей</h2>
+                <p class="section-subtitle">Найдите идеальный инструмент за 2 клика</p>
+            </div>
+            <div class="comparison-controls">
+                <div class="model-select">
+                    <label for="model1"><i class="fas fa-robot"></i> Первая модель:</label>
+                    <select id="model1">
+                        <option value="">Выберите модель...</option>
+                        <option value="gpt-4">GPT-4 Turbo</option>
+                        <option value="claude-3">Claude 3 Opus</option>
+                        <option value="gemini">Gemini Ultra</option>
+                        <option value="midjourney">Midjourney V6</option>
+                        <option value="dalle">DALL-E 3</option>
+                        <option value="stable">Stable Diffusion 3</option>
+                    </select>
+                </div>
+                <div class="vs-circle">VS</div>
+                <div class="model-select">
+                    <label for="model2"><i class="fas fa-robot"></i> Вторая модель:</label>
+                    <select id="model2">
+                        <option value="">Выберите модель...</option>
+                        <option value="gpt-4">GPT-4 Turbo</option>
+                        <option value="claude-3">Claude 3 Opus</option>
+                        <option value="gemini">Gemini Ultra</option>
+                        <option value="midjourney">Midjourney V6</option>
+                        <option value="dalle">DALL-E 3</option>
+                        <option value="stable">Stable Diffusion 3</option>
+                    </select>
+                </div>
+                <button id="compareBtn" class="btn-primary"><i class="fas fa-chart-bar"></i> Сравнить</button>
+            </div>
+            <div class="comparison-result" id="comparisonResult"></div>
+        </section>
+
+        <!-- Раздел 4: Промпты -->
+        <section id="prompts" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-lightbulb"></i> Готовые промпты</h2>
+                <p class="section-subtitle">Копируйте и используйте прямо сейчас</p>
+            </div>
+            <div class="prompts-categories">
+                <button class="category-btn active" data-category="all">Все</button>
+                <button class="category-btn" data-category="text">Текст</button>
+                <button class="category-btn" data-category="image">Изображения</button>
+                <button class="category-btn" data-category="code">Код</button>
+                <button class="category-btn" data-category="study">Учеба</button>
+            </div>
+            <div class="prompts-grid" id="promptsGrid"></div>
+        </section>
+
+        <!-- Раздел 5: Возможности -->
+        <section id="features" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-magic"></i> Удивительные возможности</h2>
+                <p class="section-subtitle">Что умеют современные нейросети</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-language"></i></div>
+                    <h3>Перевод в реальном времени</h3>
+                    <p>Переводите речь и текст на 100+ языков с сохранением смысла и интонации.</p>
+                    <div class="feature-example"><strong>Пример:</strong> Переводчик для путешествий, который понимает сленг</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3>Генерация из текста</h3>
+                    <p>Опишите что угодно — нейросеть создаст изображение, видео или 3D-модель.</p>
+                    <div class="feature-example"><strong>Пример:</strong> "Космический кот в скафандре, цифровое искусство"</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-code"></i></div>
+                    <h3>Написание кода</h3>
+                    <p>Создавайте сайты, приложения и скрипты по описанию на обычном языке.</p>
+                    <div class="feature-example"><strong>Пример:</strong> "Создай калькулятор на JavaScript с темным режимом"</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-video"></i></div>
+                    <h3>Озвучка и видео</h3>
+                    <p>Создавайте реалистичные голоса и видео с любым говорящим персонажем.</p>
+                    <div class="feature-example"><strong>Пример:</strong> Видео-презентация с вашим цифровым аватаром</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Анализ данных</h3>
+                    <p>Находите скрытые закономерности в таблицах, графиках и отчетах.</p>
+                    <div class="feature-example"><strong>Пример:</strong> Прогноз продаж на основе прошлых данных</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-music"></i></div>
+                    <h3>Создание музыки</h3>
+                    <p>Генерируйте уникальные музыкальные треки в любом стиле по описанию.</p>
+                    <div class="feature-example"><strong>Пример:</strong> "Эпическая оркестровая музыка для трейлера игры"</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Раздел 6: Обучение -->
+        <section id="learning" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-graduation-cap"></i> Начните прямо сейчас</h2>
+                <p class="section-subtitle">3 простых шага к использованию ИИ</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Выберите задачу</h3>
+                    <p>Что вы хотите сделать? Написать текст, создать картинку, написать код?</p>
+                    <div class="step-tip"><i class="fas fa-lightbulb"></i><span>Начните с простого: "Напиши письмо" или "Создай логотип"</span></div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Подберите нейросеть</h3>
+                    <p>Используйте нашу таблицу сравнения или промпты для выбора инструмента.</p>
+                    <div class="step-tip"><i class="fas fa-lightbulb"></i><span>Для текста — GPT-4, для картинок — Midjourney</span></div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Используйте готовые промпты</h3>
+                    <p>Копируйте шаблоны запросов и адаптируйте их под свои нужды.</p>
+                    <div class="step-tip"><i class="fas fa-lightbulb"></i><span>Чем конкретнее запрос, тем лучше результат</span></div>
+                </div>
+            </div>
+            <div class="cta-box">
+                <h3><i class="fas fa-rocket"></i> Готовы начать?</h3>
+                <p>Попробуйте прямо сейчас — это бесплатно и не требует установки!</p>
+                <div class="cta-buttons">
+                    <button class="btn-primary" id="tryFirst"><i class="fas fa-play"></i> Попробовать первый промпт</button>
+                    <button class="btn-secondary" id="seeComparison"><i class="fas fa-chart-bar"></i> Сравнить модели</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-brain"></i> AI Assistant</h4>
+                    <p>Образовательная платформа для всех, кто хочет научиться использовать нейросети.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Быстрые ссылки</h4>
+                    <ul>
+                        <li><a href="#models"><i class="fas fa-arrow-right"></i> Все модели</a></li>
+                        <li><a href="#prompts"><i class="fas fa-arrow-right"></i> Библиотека промптов</a></li>
+                        <li><a href="#compare"><i class="fas fa-arrow-right"></i> Сравнение</a></li>
+                        <li><a href="#learning"><i class="fas fa-arrow-right"></i> Обучение</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Контакты</h4>
+                    <p>Вопросы и предложения:</p>
+                    <div class="social">
+                        <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI Assistant. Все для обучения, все бесплатно.</p>
+                <p>Проект обновляется ежедневно с учетом новых технологий.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для промптов -->
+    <div class="modal" id="promptModal">
+        <div class="modal-content">
+            <button class="close-modal">&times;</button>
+            <h3 id="modalPromptTitle"></h3>
+            <div class="modal-body">
+                <div class="prompt-example">
+                    <h4><i class="fas fa-terminal"></i> Промпт:</h4>
+                    <div class="prompt-text" id="modalPromptText"></div>
+                    <button class="btn-copy" id="copyPrompt"><i class="fas fa-copy"></i> Копировать</button>
+                </div>
+                <div class="prompt-tips">
+                    <h4><i class="fas fa-lightbulb"></i> Советы:</h4>
+                    <p id="modalPromptTips"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Секция с ссылками на все модели (добавлена в body) -->
+    <div class="all-models-links">
+        <div class="container">
+            <h3><i class="fas fa-external-link-alt"></i> Прямые ссылки на все модели</h3>
+            <div class="links-grid">
+                <a href="https://chat.openai.com" target="_blank" class="model-link"><i class="fas fa-comment"></i> ChatGPT (GPT-4)</a>
+                <a href="https://claude.ai" target="_blank" class="model-link"><i class="fas fa-shield-alt"></i> Claude 3</a>
+                <a href="https://gemini.google.com" target="_blank" class="model-link"><i class="fab fa-google"></i> Google Gemini</a>
+                <a href="https://www.midjourney.com" target="_blank" class="model-link"><i class="fas fa-palette"></i> Midjourney</a>
+                <a href="https://openai.com/dall-e-3" target="_blank" class="model-link"><i class="fas fa-image"></i> DALL-E 3</a>
+                <a href="https://stability.ai" target="_blank" class="model-link"><i class="fas fa-code-branch"></i> Stable Diffusion</a>
+                <a href="https://github.com/features/copilot" target="_blank" class="model-link"><i class="fas fa-code"></i> GitHub Copilot</a>
+                <a href="https://www.perplexity.ai" target="_blank" class="model-link"><i class="fas fa-search"></i> Perplexity AI</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
